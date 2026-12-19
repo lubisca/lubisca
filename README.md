@@ -35,6 +35,7 @@
 <img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/BLENDER-button.png" height="28" alt="Blender">
 <img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/AFFINITY-button.png" height="28" alt="Affinity">
 <img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/LINUX-button.png" height="28" alt="Linux">
+<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/BITWARDEN-button.png" height="28" alt="Bitwarden">
 
 ## ***Social*** 
 <div align="center">
